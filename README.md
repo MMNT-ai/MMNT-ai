@@ -24,3 +24,23 @@ I like building across the stack and exploring my options: Cadence Virtuoso anal
 - **Digital design:** Verilog HDL, FSMs, RTL modeling, ModelSim, Quartus Prime
 - **Embedded & IoT:** ESP32, FreeRTOS, Arduino, Raspberry Pi, UART/SPI/I2C, TinyML, PCB layout (EasyEDA)
 - **Programming:** C++, Python (NumPy, Pandas, Scikit-Learn), MATLAB, SQL, LaTeX
+
+## All projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [New Galácticos](https://github.com/MMNT-ai/New-Galacticos) | End-to-end football intelligence platform: tactical ML/DL scouting, broadcast computer vision, bilingual AI scouting agency | PyTorch, YOLOv8, RF-DETR, ByteTrack, FastAPI, Next.js, RAG |
+| [CMOS Analog Design](https://github.com/MMNT-ai/CMOS-Analog-Design-Cadence) | MOS characterization, differential pair, cascode amplifier | Cadence Virtuoso, ADE XL, CMOS |
+| [Function Generator 10 kHz–1 MHz](https://github.com/MMNT-ai/Function-Generator-10kHz-1MHz-Cadence) | Three-stage op-amp function generator with THD analysis | Cadence Virtuoso, op-amps, integrator, active filter |
+| [High-Speed CMOS Frequency Dividers](https://github.com/MMNT-ai/High-Speed-CMOS-Frequency-Dividers-By-2-and-5) | 65 nm TSPC divide-by-2 and divide-by-5 (ECE 271 team project) | Cadence Virtuoso, 65 nm CMOS, TSPC, VLSI |
+| [MC6809 Processor](https://github.com/MMNT-ai/MC6809-Processor-Verilog) | Multi-cycle MC6809 CPU core | Verilog-2001, RTL, FSM, ModelSim |
+| [Verilog HDL Projects](https://github.com/MMNT-ai/Verilog-HDL-Projects) | RTL projects incl. bank queue management system | Verilog, RTL, FSM, LUT ROM |
+| [Acoustic Echo Canceller](https://github.com/MMNT-ai/Echo-Canceller-MATLAB) | Six-phase MATLAB echo canceller | MATLAB, DSP, adaptive filtering, least squares |
+| [EcoLogic](https://github.com/MMNT-ai/EcoLogic-Environmental-Monitoring-Station) | Solar-powered IoT environmental station with TinyML | ESP32, TinyML, Blynk, PCB design |
+| [WeatherSense Edge](https://github.com/MMNT-ai/WeatherSense-Edge) | IoT weather telemetry + 6-hour temperature forecasting | Proteus, Arduino, Python, scikit-learn |
+| [ESP32 Smart Home](https://github.com/MMNT-ai/smart-home-automation-system) | Modular smart-home prototype | ESP32, FreeRTOS, C++, Blynk |
+| [Auto-Mode Fan Controller](https://github.com/MMNT-ai/auto-mode-fan-controller) | MCU-less analog closed-loop fan controller | Analog design, comparators, flash ADC, discrete logic, PCB |
+
+## Connect
+- GitHub: [github.com/MMNT-ai](https://github.com/MMNT-ai)
+- LinkedIn: [linkedin.com/in/mohamed-mostafa-0b732234a](https://www.linkedin.com/in/mohamed-mostafa-0b732234a)
