@@ -1,6 +1,6 @@
 # Mohamed Mostafa Nasr
 
-**Electronics & Communications Engineering student** — AI/ML, analog IC design, DSP, RTL, and embedded systems.
+**Electronics & Communications Engineering student** —  Analog IC design, AI/ML, DSP, RTL, and embedded systems.
 
 I build AI systems and the hardware they run on: end-to-end ML/DL and computer-vision platforms, Cadence Virtuoso circuit design, MATLAB signal processing, synthesizable Verilog, and ESP32/TinyML systems with custom PCBs.
 
