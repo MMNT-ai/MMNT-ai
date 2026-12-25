@@ -23,7 +23,7 @@ I like building across the stack and exploring my options: Cadence Virtuoso anal
 - **DSP & communications:** MATLAB, filter design (Butterworth/elliptic), adaptive filtering, least-squares estimation, FFT/PSD
 - **Digital design:** Verilog HDL, FSMs, RTL modeling, ModelSim, Quartus Prime
 - **Embedded & IoT:** ESP32, FreeRTOS, Arduino, Raspberry Pi, UART/SPI/I2C, TinyML, PCB layout (EasyEDA)
-- **Programming:** C++, Python (NumPy, Pandas, Scikit-Learn), MATLAB, SQL, LaTeX
+- **Programming:** C++, Python (NumPy, Pandas, Scikit-Learn), MATLAB, SQL
 
 ## All projects
 
