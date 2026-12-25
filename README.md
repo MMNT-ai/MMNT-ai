@@ -1,0 +1,24 @@
+# Mohamed Mostafa Nasr
+
+**Electronics & Communications Engineering student** — analog IC design, DSP, RTL, and embedded systems.
+
+I build hardware and the software that runs on it: Cadence Virtuoso circuit design, MATLAB signal processing, synthesizable Verilog, and ESP32/TinyML systems with custom PCBs.
+
+## Featured projects
+
+| Project | What it is | Headline result |
+|---|---|---|
+| [Acoustic Echo Canceller](https://github.com/MMNT-ai/Echo-Canceller-MATLAB) | Six-phase MATLAB DSP project: sampling, filter design, room-channel modeling, regularised least-squares estimation, double-talk handling | **29.81 dB ERLE**, −44.73 dB misalignment |
+| [CMOS Analog Design](https://github.com/MMNT-ai/CMOS-Analog-Design-Cadence) | MOS characterization, differential pair, and cascode amplifier in Cadence Virtuoso / ADE XL | 20.5 dB gain, **53 dB CMRR**; cascode 37.25 dB @ 1.04 MHz |
+| [Function Generator 10 kHz–1 MHz](https://github.com/MMNT-ai/Function-Generator-10kHz-1MHz-Cadence) | Three-stage op-amp design: astable multivibrator, integrator, active low-pass filter | Square/triangle/sine over a 100× range, **3.99% THD @ 1 MHz** |
+| [High-Speed CMOS Frequency Dividers](https://github.com/MMNT-ai/High-Speed-CMOS-Frequency-Dividers-By-2-and-5) | 65 nm TSPC divide-by-2 and divide-by-5 with duty-cycle correction (ECE 271, team project) | Verified to **11 GHz @ 0.61 V**, 1.892 µW @ 3 GHz |
+| [MC6809 Processor in Verilog](https://github.com/MMNT-ai/MC6809-Processor-Verilog) | Multi-cycle 8-bit CISC CPU: decoder, control FSM, datapath, ALU, effective-address unit | Synthesizable Verilog-2001, 8 self-checking testbenches |
+| [EcoLogic](https://github.com/MMNT-ai/EcoLogic-Environmental-Monitoring-Station) | Solar-powered IoT environmental station: ESP32 dual-axis tracker, custom PCB, Blynk + web dashboard (team leader, AI–Hardware) | TinyML air-quality classifier **97.01%** accuracy; 6-hour temperature forecast MAE 1.78 °C |
+
+## Toolbox
+
+- **Analog IC & circuits:** Cadence Virtuoso, ADE XL, differential pairs, cascodes, op-amps, TSPC logic
+- **DSP & communications:** MATLAB, filter design (Butterworth/elliptic), adaptive filtering, least-squares estimation, FFT/PSD
+- **Digital design:** Verilog HDL, FSMs, RTL modeling, ModelSim, Quartus Prime
+- **Embedded & IoT:** ESP32, FreeRTOS, Arduino, Raspberry Pi, UART/SPI/I2C, TinyML, PCB layout (EasyEDA)
+- **Programming:** C++, Python (NumPy, Pandas, Scikit-Learn), MATLAB, SQL, LaTeX
