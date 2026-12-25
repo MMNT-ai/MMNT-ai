@@ -1,8 +1,8 @@
 # Mohamed Mostafa Nasr
 
-**Electronics & Communications Engineering student** — analog IC design first, then AI/ML, digital logic, and embedded systems.
+**Electronics & Communications Engineering student** — analog IC design first, then AI/ML, DSP, digital logic, and embedded systems.
 
-My core interest is analog IC design — Cadence Virtuoso circuit design, differential pairs, cascodes and op-amps — backed by end-to-end AI/ML and computer-vision platforms, synthesizable Verilog logic, MATLAB signal processing, and ESP32/TinyML embedded systems with custom PCBs.
+My core interest is analog IC design — Cadence Virtuoso circuit design, differential pairs, cascodes and op-amps — backed by end-to-end AI/ML and computer-vision platforms, MATLAB DSP and signal processing, synthesizable Verilog logic, and ESP32/TinyML embedded systems with custom PCBs.
 
 ## Featured projects
 
