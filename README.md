@@ -1,13 +1,14 @@
 # Mohamed Mostafa Nasr
 
-**Electronics & Communications Engineering student** — analog IC design, DSP, RTL, and embedded systems.
+**Electronics & Communications Engineering student** — AI/ML, analog IC design, DSP, RTL, and embedded systems.
 
-I build hardware and the software that runs on it: Cadence Virtuoso circuit design, MATLAB signal processing, synthesizable Verilog, and ESP32/TinyML systems with custom PCBs.
+I build AI systems and the hardware they run on: end-to-end ML/DL and computer-vision platforms, Cadence Virtuoso circuit design, MATLAB signal processing, synthesizable Verilog, and ESP32/TinyML systems with custom PCBs.
 
 ## Featured projects
 
 | Project | What it is | Headline result |
 |---|---|---|
+| [New Galácticos](https://github.com/MMNT-ai/New-Galacticos) | End-to-end football intelligence platform: tactical ML/DL scouting engine (3 ensembles, 41-feature contract), broadcast computer vision (YOLOv8/RF-DETR + ByteTrack + pitch homography), and a bilingual conversational AI scouting agency with local RAG — FastAPI + Next.js 15 | **85.1%** role Top-1, **0.9434** U23 breakout ROC-AUC, 24,757-player dual catalog |
 | [Acoustic Echo Canceller](https://github.com/MMNT-ai/Echo-Canceller-MATLAB) | Six-phase MATLAB DSP project: sampling, filter design, room-channel modeling, regularised least-squares estimation, double-talk handling | **29.81 dB ERLE**, −44.73 dB misalignment |
 | [CMOS Analog Design](https://github.com/MMNT-ai/CMOS-Analog-Design-Cadence) | MOS characterization, differential pair, and cascode amplifier in Cadence Virtuoso / ADE XL | 20.5 dB gain, **53 dB CMRR**; cascode 37.25 dB @ 1.04 MHz |
 | [Function Generator 10 kHz–1 MHz](https://github.com/MMNT-ai/Function-Generator-10kHz-1MHz-Cadence) | Three-stage op-amp design: astable multivibrator, integrator, active low-pass filter | Square/triangle/sine over a 100× range, **3.99% THD @ 1 MHz** |
@@ -17,6 +18,7 @@ I build hardware and the software that runs on it: Cadence Virtuoso circuit desi
 
 ## Toolbox
 
+- **AI / ML & computer vision:** PyTorch, scikit-learn, XGBoost/LightGBM/CatBoost, YOLOv8, RF-DETR, ByteTrack, RAG, LLM agents (LiteLLM), FastAPI, Next.js
 - **Analog IC & circuits:** Cadence Virtuoso, ADE XL, differential pairs, cascodes, op-amps, TSPC logic
 - **DSP & communications:** MATLAB, filter design (Butterworth/elliptic), adaptive filtering, least-squares estimation, FFT/PSD
 - **Digital design:** Verilog HDL, FSMs, RTL modeling, ModelSim, Quartus Prime
