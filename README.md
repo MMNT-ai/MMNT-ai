@@ -1,8 +1,8 @@
 # Mohamed Mostafa Nasr
 
-**Electronics & Communications Engineering student** —  Analog IC design, AI/ML, DSP, RTL, and embedded systems.
+**Electronics & Communications Engineering student** — analog IC design first, then AI/ML, digital logic, and embedded systems.
 
-I build AI systems and the hardware they run on: end-to-end ML/DL and computer-vision platforms, Cadence Virtuoso circuit design, MATLAB signal processing, synthesizable Verilog, and ESP32/TinyML systems with custom PCBs.
+My core interest is analog IC design — Cadence Virtuoso circuit design, differential pairs, cascodes and op-amps — backed by end-to-end AI/ML and computer-vision platforms, synthesizable Verilog logic, MATLAB signal processing, and ESP32/TinyML embedded systems with custom PCBs.
 
 ## Featured projects
 
@@ -18,8 +18,8 @@ I build AI systems and the hardware they run on: end-to-end ML/DL and computer-v
 
 ## Toolbox
 
-- **AI / ML & computer vision:** PyTorch, scikit-learn, XGBoost/LightGBM/CatBoost, YOLOv8, RF-DETR, ByteTrack, RAG, LLM agents (LiteLLM), FastAPI, Next.js
 - **Analog IC & circuits:** Cadence Virtuoso, ADE XL, differential pairs, cascodes, op-amps, TSPC logic
+- **AI / ML & computer vision:** PyTorch, scikit-learn, XGBoost/LightGBM/CatBoost, YOLOv8, RF-DETR, ByteTrack, RAG, LLM agents (LiteLLM), FastAPI, Next.js
 - **DSP & communications:** MATLAB, filter design (Butterworth/elliptic), adaptive filtering, least-squares estimation, FFT/PSD
 - **Digital design:** Verilog HDL, FSMs, RTL modeling, ModelSim, Quartus Prime
 - **Embedded & IoT:** ESP32, FreeRTOS, Arduino, Raspberry Pi, UART/SPI/I2C, TinyML, PCB layout (EasyEDA)
